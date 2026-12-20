@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "findlands": {
-      "type": "http",
-      "url": "https://api.findlands.in/mcp"
-    }
-  }
-}
