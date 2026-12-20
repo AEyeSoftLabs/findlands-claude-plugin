@@ -1,0 +1,7 @@
+{
+  "name": "findlands",
+  "displayName": "findlands",
+  "version": "1.0.0",
+  "description": "Ask about plot and villa layouts around Hyderabad from the Telangana RERA register: search by place, developer or distance, open a project's registration and ads, and count projects by district or mandal.",
+  "author": { "name": "findlands", "url": "https://findlands.in" }
+}
