@@ -8,7 +8,7 @@ registered?", or "how many projects are lapsed in Sangareddy?".
 ## What's inside
 
 - **findlands connector** (`https://api.findlands.in/mcp`), read-only, with four tools: `guide`
-  (what the data is and how fresh), `search`, `project` (one project in full, with its ads) and
+  (what the data is and how fresh), `search`, `project` (one project in full) and
   `totals`.
 - **findlands-projects skill**, which tells Claude how to use them: check the data date, cite RERA
   numbers, and say when a distance is approximate.
@@ -22,6 +22,5 @@ sign-in is needed. In Claude Code:
 
 ## Data
 
-The connector sends Claude's search terms to api.findlands.in and returns public RERA register data
-and public Meta Ad Library ads. It needs no account, stores nothing about you, and keeps only the
-caller's IP in memory for a few minutes to limit requests.
+The connector sends Claude's search terms to api.findlands.in and returns public RERA register data. It needs no account and stores nothing about you on disk; the
+caller's network address is held in the server's memory, only to limit requests.
